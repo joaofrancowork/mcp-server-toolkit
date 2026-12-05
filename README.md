@@ -5,6 +5,9 @@
 ![Node](https://img.shields.io/badge/node-%E2%89%A522.13-black)
 ![License](https://img.shields.io/badge/license-MIT-black)
 
+> **Origin.** Written while giving AI agents access to data at [ELEVA](https://www.eleva-ai.pt): the useful tools are the ones you can safely hand to a model that may have read a malicious page.
+> Built in November 2026 with Claude Code as a pair programmer: I set the problem, design and evaluation, reviewed the code and ran every experiment on my own machine. Open [issues](https://github.com/joaofrancowork/mcp-server-toolkit/issues) list what comes next.
+
 A [Model Context Protocol](https://modelcontextprotocol.io) server that gives AI agents
 (Claude Desktop, Claude Code, any MCP client) **data tools**: read-only SQL, CSV profiling,
 JSON queries, web fetch and text diffs. It is built for the failure mode that matters with
@@ -112,7 +115,8 @@ packed tarball.
 
 - [ ] Streamable HTTP transport with OAuth for remote deployments
 - [ ] Parquet support via DuckDB (read-only)
-- [ ] Per-tool rate limits and an audit log of tool calls
+- [x] Audit log of tool calls
+- [ ] Per-tool rate limits
 - [ ] `fetch_url` content extraction with Readability
 
 ## License
